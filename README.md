@@ -134,6 +134,7 @@ https://github.com/Baihu00
 6840011160 นายเกียรติยศ สมสะอาด หน้าที่ พัฒนา Backend และ REST API
 
 6840010881 นางสาวดวงตะวัง นาหมึด หน้าที่ ระบบ UX/UI แบบ Responsive และเอกสารประกอบ
+https://github.com/Duangtawan-cpu
 
 6840011143 นายพุฒิโชค แสงแก้ว หน้าที่ พัฒนา Frontend  ฐานข้อมูล ทดสอบ และเอกสารประกอบ
 https://github.com/Putthichok-S
